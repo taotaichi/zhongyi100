@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#211b17">
+<title>看圖學中醫｜100張圖解</title>
+<style>
+:root{--ink:#28211d;--muted:#766b60;--paper:#f5efdf;--card:#fffaf0;--gold:#c49a48;--green:#557d59;--red:#b95743;--blue:#456f8b;--line:#d8cdb8}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"PingFang TC","Noto Sans TC",sans-serif;line-height:1.65}
+header{background:radial-gradient(circle at 80% 0%,#51402d 0,#211b17 48%,#171310 100%);color:#f7edcf;padding:18px 20px 20px}
+.wrap{max-width:1080px;margin:auto}.topline{font-size:.78rem;letter-spacing:.18em;color:#d7bd82}.hero{display:grid;grid-template-columns:1fr 110px;gap:16px;align-items:center;padding:12px 0 0}
+h1{font-family:"Noto Serif TC","Songti TC",serif;font-size:clamp(1.8rem,5vw,3rem);line-height:1.18;margin:4px 0 8px;letter-spacing:.06em}
+.lead{color:#e4d9c2;max-width:570px;font-size:.94rem;margin:6px 0}.hero-art{min-height:90px;display:grid;place-items:center}
+.taiji{width:82px;aspect-ratio:1;border-radius:50%;background:linear-gradient(90deg,#f4e8c8 50%,#2a211b 50%);position:relative;border:8px solid #d6bd7d;box-shadow:0 18px 50px #0006}
+.taiji:before,.taiji:after{content:"";position:absolute;left:25%;width:50%;height:50%;border-radius:50%;background:#2a211b}
+.taiji:before{top:0}.taiji:after{bottom:0;background:#f4e8c8}
+.taiji i,.taiji b{position:absolute;z-index:2;width:12%;height:12%;border-radius:50%;left:44%}
+.taiji i{top:19%;background:#f4e8c8}.taiji b{bottom:19%;background:#2a211b}
+main{max-width:1080px;margin:auto;padding:18px 20px 70px}.eyebrow{color:var(--green);font-size:.78rem;font-weight:800;letter-spacing:.15em}
+h2{font-family:"Noto Serif TC","Songti TC",serif;font-size:1.8rem;margin:5px 0 14px}
+.section-intro{color:var(--muted);margin-top:0}
+.theme-grid{display:flex;gap:9px;margin:12px -2px 22px;padding:2px 2px 10px;overflow-x:auto;overscroll-behavior-inline:contain;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.theme{background:#fffaf0;border:1px solid var(--line);border-radius:12px;padding:8px 12px;text-align:left;color:inherit;cursor:pointer;transition:.18s;min-height:0;min-width:112px;flex:0 0 auto;scroll-snap-align:start}
+.theme:hover{transform:translateY(-2px);box-shadow:0 8px 22px #38271912;border-color:var(--gold)}
+.theme .num{font-size:.63rem;color:var(--green);font-weight:800;letter-spacing:.1em}.theme strong{display:block;font-family:"Noto Serif TC","Songti TC",serif;font-size:.94rem;margin:1px 0;white-space:nowrap}.theme small{color:var(--muted);font-size:.7rem}
+.card-view{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(18px,4vw,36px);box-shadow:0 12px 32px #3827190d}
+.card-head{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+.pill{border-radius:99px;background:#2b231e;color:#f5e8c7;padding:5px 13px;font-size:.78rem;font-weight:700}
+.kicker{color:var(--green);font-size:.8rem;font-weight:800;letter-spacing:.12em}
+.card-title{text-align:center;margin:18px 0 6px;font-family:"Noto Serif TC","Songti TC",serif;font-size:clamp(1.8rem,4vw,2.8rem);line-height:1.3}
+.subtitle{text-align:center;color:var(--muted);margin:0 auto 24px;max-width:680px}
+.concept{display:grid;grid-template-columns:1fr 190px 1fr;gap:14px;align-items:center;margin:20px 0 28px}
+.pole{border:1px solid var(--line);border-radius:14px;padding:16px;background:#fffdf7;min-height:170px}
+.pole h3{font-family:"Noto Serif TC","Songti TC",serif;font-size:1.35rem;margin:0 0 7px}.pole.yang h3{color:var(--red)}.pole.yin h3{color:var(--blue)}
+.pole p{margin:5px 0;color:#51483f}.mini{font-size:.85rem;color:var(--muted)}
+.mini-taiji{width:150px;height:150px;border-radius:50%;margin:auto;background:linear-gradient(90deg,#f4e8c8 50%,#302721 50%);position:relative;border:5px solid #c8a55f}
+.mini-taiji:before,.mini-taiji:after{content:"";position:absolute;left:25%;width:50%;height:50%;border-radius:50%;background:#302721}.mini-taiji:before{top:0}.mini-taiji:after{bottom:0;background:#f4e8c8}
+.mini-taiji i,.mini-taiji b{position:absolute;z-index:2;width:12%;height:12%;border-radius:50%;left:44%}.mini-taiji i{top:19%;background:#f4e8c8}.mini-taiji b{bottom:19%;background:#302721}
+.principles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0}
+.principle{border:1px solid var(--line);border-radius:13px;padding:15px;background:#fffdf8}
+.principle b{display:block;color:#8d6930;margin-bottom:4px}.principle p{margin:0;font-size:.94rem}
+.callout{background:#29221d;color:#f4e6c3;border-radius:14px;padding:18px 20px;margin:20px 0}.callout strong{color:#e5c477}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0}
+.info{background:#f7f0e2;border-radius:13px;padding:16px}.info h3{margin:0 0 7px;font-size:1rem}.info p{margin:0;color:#51483f}
+.notice{font-size:.84rem;color:#766b60;border-top:1px solid var(--line);padding-top:14px;margin-top:22px}
+.navrow{display:flex;justify-content:space-between;gap:12px;margin-top:18px}
+button.nav{border:1px solid var(--line);background:#fffaf0;color:var(--ink);padding:10px 15px;border-radius:10px;cursor:pointer;font:inherit}
+button.nav:disabled{opacity:.4;cursor:not-allowed}
+footer{background:#211b17;color:#d8cdb8;padding:22px 20px;font-size:.82rem}footer a{color:#e6c77d}
+.hidden{display:none!important}
+.five-wheel{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:20px 0}
+.phase{border-radius:14px;padding:14px 9px;text-align:center;border:1px solid var(--line);background:#fffdf8;min-width:0}
+.phase .symbol{font-family:serif;font-size:2rem;display:block;line-height:1.2;margin-bottom:6px}
+.phase b{display:block;font-size:1.12rem}.phase small{display:block;color:var(--muted);font-size:.78rem;margin-top:4px}
+.phase.wood{border-top:4px solid #63845c}.phase.fire{border-top:4px solid #c65b45}.phase.earth{border-top:4px solid #c49a48}.phase.metal{border-top:4px solid #9a9b98}.phase.water{border-top:4px solid #456f8b}
+.relation{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+.relation>div{border:1px solid var(--line);border-radius:14px;padding:16px;background:#fffdf8}
+.relation h3{margin:0 0 8px;font-size:1.05rem}.cycle{font-weight:800;letter-spacing:.04em;font-size:1rem;color:#795c2c;line-height:1.9}
+.sequence{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin:8px 0}.sequence span{background:#f2e8d5;padding:5px 9px;border-radius:8px;font-weight:700}.sequence em{font-style:normal;color:var(--muted)}
+@media(max-width:650px){.five-wheel{grid-template-columns:repeat(5,minmax(76px,1fr));overflow-x:auto;padding-bottom:7px}.phase{padding:11px 6px}.phase .symbol{font-size:1.6rem}.phase b{font-size:1rem}.phase small{font-size:.7rem}.relation{grid-template-columns:1fr}}
+@media(min-width:720px){.theme{min-width:132px}.theme-grid{margin-bottom:26px}}
+@media(max-width:650px){.hero{grid-template-columns:1fr 70px;text-align:left;padding-top:10px}.hero-art{min-height:70px}.taiji{width:58px;border-width:3px}.concept{grid-template-columns:1fr 110px 1fr;gap:8px}.mini-taiji{width:100px;height:100px}.pole{padding:11px;min-height:185px}.pole h3{font-size:1.12rem}.pole p{font-size:.88rem}.principles,.two-col{grid-template-columns:1fr}}
+@media(max-width:390px){.concept{grid-template-columns:1fr}.mini-taiji{grid-row:1;width:112px;height:112px}.pole{min-height:auto}}
+
+.topic-heading{font-size:1.35rem;margin-bottom:2px}.topic-heading span{font:normal .72rem system-ui;color:var(--muted)}
+.theme-grid{gap:7px;margin:10px -2px 14px;padding:2px 2px 8px}
+.theme{min-width:100px;padding:6px 9px;border-radius:10px}
+.theme strong{font-size:.84rem;margin:0}.theme .num{font-size:.59rem}.theme small{font-size:.66rem}
+.theme.active{background:#2b231e;color:#f5e8c7;border-color:#2b231e}.theme.active .num,.theme.active small{color:#e4c77e}
+.lesson-picker{display:grid;grid-template-columns:160px minmax(0,1fr);gap:14px;align-items:stretch;margin:0 0 18px;padding:12px;background:#eee5d3;border:1px solid var(--line);border-radius:14px}
+.selected-topic{display:flex;flex-direction:column;justify-content:center;padding:4px 8px;border-right:1px solid #d2c4aa}
+.selected-topic strong{font-family:'Noto Serif TC','Songti TC',serif;font-size:1.1rem;margin:5px 0}.selected-topic small{color:var(--muted);font-size:.78rem}
+.lesson-list-wrap{min-width:0}.lesson-list-label{font-size:.82rem;font-weight:800;margin:0 0 7px;display:flex;justify-content:space-between;gap:8px}.lesson-list-label small{font-weight:400;color:var(--muted)}
+.lesson-list{display:flex;flex-direction:column;gap:5px;max-height:142px;overflow-y:auto;padding:1px 5px 1px 1px;overscroll-behavior:contain;scrollbar-width:thin}
+.lesson-option{display:flex;align-items:center;gap:9px;width:100%;border:1px solid transparent;border-radius:8px;background:#fffaf0;padding:7px 10px;text-align:left;color:var(--ink);font:inherit;font-size:.84rem;cursor:pointer;flex:0 0 auto}
+.lesson-option .lesson-no{font-size:.68rem;color:var(--green);font-weight:800;min-width:34px}.lesson-option.active{border-color:var(--gold);background:#fff4d9;box-shadow:inset 3px 0 #b88b3d}.lesson-option .status{margin-left:auto;font-size:.67rem;color:#8a7d6d;white-space:nowrap}
+.lesson-area{scroll-margin-top:10px}.card-view{margin:0}.empty-card{background:var(--card);border:1px dashed var(--line);border-radius:18px;padding:30px;text-align:center;color:var(--muted)}
+@media(max-width:650px){.lesson-picker{grid-template-columns:112px minmax(0,1fr);gap:8px;padding:9px}.selected-topic{padding:3px 5px}.selected-topic strong{font-size:.94rem}.lesson-list{max-height:132px}.lesson-list-label{font-size:.76rem;flex-direction:column;gap:0}.lesson-option{padding:6px 8px;font-size:.8rem}}
+@media(max-width:390px){.lesson-picker{grid-template-columns:1fr}.selected-topic{border-right:0;border-bottom:1px solid #d2c4aa;padding:2px 4px 8px}.selected-topic strong{margin:2px 0}}
+
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <div class="topline">TRADITIONAL CHINESE MEDICINE · VISUAL LEARNING</div>
+  <div class="hero">
+   <div><h1>看圖學中醫</h1><div style="font-family:'Noto Serif TC','Songti TC',serif;font-size:1.35rem;color:#e7c97f">100 張圖解・一張一個觀念</div>
+    <p class="lead">從陰陽、五行到臟腑、經絡，用清楚的圖解與白話說明，逐步建立中醫知識地圖。</p>
+   </div>
+   <div class="hero-art"><div class="taiji"><i></i><b></b></div></div>
+  </div>
+ </div>
+</header>
+<main>
+ <section class="topic-section">
+  <div class="eyebrow">LEARNING MAP</div><h2 class="topic-heading">主題導覽 <span>← 左右滑動選擇主題 →</span></h2>
+  <p class="section-intro">共10個主題・100張圖解</p>
+  <div class="theme-grid" id="themes" aria-label="選擇學習主題"></div>
+ </section>
+ <section class="lesson-picker" aria-label="選擇圖解">
+  <div class="selected-topic"><span class="eyebrow">CURRENT TOPIC</span><strong id="selectedTopicName">01｜中醫基礎</strong><small id="selectedTopicCount">共 5 張圖解</small></div>
+  <div class="lesson-list-wrap"><div class="lesson-list-label">本主題圖解目錄 <small>上下滑動・點選切換</small></div><div class="lesson-list" id="lessonList" role="list"></div></div>
+ </section>
+ <section id="lesson" class="lesson-area" aria-live="polite"><div id="cardStage"></div></section>
+</main>
+<footer><div class="wrap">看圖學中醫｜100張圖解・一張一個觀念<br>本網站為中醫傳統理論的入門學習資料，不取代醫師診斷與治療。<br>參考閱讀：<a href="https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/technology-edu/teacher-edu-program/CDI020150975_Attachment_2.pdf" target="_blank" rel="noopener">香港教育局：中醫藥基本概念及中醫學基礎理論</a> ・ <a href="https://iris.who.int/bitstream/handle/10665/206025/B0104.pdf" target="_blank" rel="noopener">世界衛生組織：傳統醫學術語（五行概念）</a> ・ <a href="https://www.mohw.gov.tw/dl-67722-30a3b9b5-6562-4c88-a8ed-fa65ee148175.html" target="_blank" rel="noopener">衛生福利部：中醫理論相關資料</a></div></footer>
+<script>
+const topics=[
+ {no:'01',name:'中醫基礎',titles:['陰陽：中醫看世界的基本觀念','五行：木、火、土、金、水的關係圖','五行與五臟：木火土金水如何配屬人體？','中醫的整體觀：人體與自然如何相連？','辨證論治：中醫如何整理身體訊息？']},
+ {no:'02',name:'五臟六腑',titles:['五臟與六腑：名稱與基本分工','心：主血脈與藏神','肺：主氣、司呼吸','脾：運化水穀與水液','肝：疏泄與藏血','腎：藏精與主水','膽：貯藏與排泄膽汁','胃：受納與腐熟水穀','小腸：受盛與化物','大腸：傳化糟粕','膀胱：貯尿與排尿','三焦：水液與氣機通道']},
+ {no:'03',name:'子午流注',titles:['子午流注：時間與經脈的傳統觀念','十二時辰與十二經脈','手太陰肺經與寅時','手陽明大腸經與卯時','足陽明胃經與辰時','足太陰脾經與巳時','手少陰心經與午時','手太陽小腸經與未時','足太陽膀胱經與申時','足少陰腎經與酉時','手厥陰心包經與戌時','手少陽三焦經與亥時','足少陽膽經與子時']},
+ {no:'04',name:'五行對應',titles:['五行與五色','五行與五味','五行與五季','五行與五方','五行與五音','五行與五穀','五行與五液','五行與五體','五行與五官','五行配屬總表']},
+ {no:'05',name:'臟腑與情緒',titles:['五志：怒、喜、思、憂、恐','怒與肝','喜與心','思與脾','憂與肺','恐與腎','情志與氣機','情緒過度的傳統病機','情志與臟腑的相互影響','五志配屬總整理']},
+ {no:'06',name:'陰與陽',titles:['陰陽在人體的基本分類','陰陽與氣血','陰陽與寒熱','陰虛與陽虛的概念','陰陽偏盛與偏衰','陰陽失調的傳統理解']},
+ {no:'07',name:'氣',titles:['氣：中醫理論中的基本概念','氣的生成','氣的推動與溫煦','氣的防禦與固攝','氣的氣化作用','氣機：升、降、出、入']},
+ {no:'08',name:'十二經絡',titles:['經絡：經脈與絡脈','十二經脈的循行概念','手三陰經','手三陽經','足三陽經','足三陰經','任脈與督脈','經絡與臟腑的聯繫','經絡循行與方向','經絡辨識入門','經絡理論與穴位','十二經脈總覽']},
+ {no:'09',name:'食物性味',titles:['四氣：寒、熱、溫、涼','平性食物的概念','五味：酸、苦、甘、辛、鹹','食物性味與歸經','寒性食物的傳統理解','熱性食物的傳統理解','溫性食物的傳統理解','涼性食物的傳統理解','酸味與收斂','苦味與清泄','甘味與補益','辛味與發散','鹹味與軟堅','食物性味如何搭配']},
+ {no:'10',name:'身體訊號與日常習慣',titles:['望：觀察外在表現','聞：聲音與氣味','問：了解生活與感受','切：脈診的基本概念','舌象：舌質與舌苔','睡眠與作息','飲食與消化','排便與小便','寒熱感受','疲倦與精神狀態','日常觀察不等於自行診斷','何時應尋求醫療協助']}
+];
+const cards={
+ '1-0':`CARD001`, '1-1':`CARD002`, '1-2':`CARD003`,
+ '1-3':`CARD004`, '1-4':`CARD005`,
+ '2-0':`CARD006`, '2-1':`CARD007`, '2-2':`CARD008`
+};
+const cardHTML={
+ CARD001:`
+   <div class="card-head"><span class="pill">圖解 001 / 100</span><span class="kicker">中醫基礎・核心觀念</span></div>
+   <h2 class="card-title">陰陽：中醫看世界的基本觀念</h2>
+   <p class="subtitle">陰陽不是兩種東西，而是用來觀察事物相互關係與變化的一種分類觀點。</p>
+   <div class="concept">
+    <div class="pole yang"><h3>陽 ☀</h3><p>明亮、溫熱</p><p>活動、向外</p><p>上升、興奮</p><div class="mini">例如：白天、日照面、活動狀態</div></div>
+    <div class="mini-taiji"><i></i><b></b></div>
+    <div class="pole yin"><h3>陰 ☾</h3><p>幽暗、寒涼</p><p>安靜、向內</p><p>下降、內守</p><div class="mini">例如：夜晚、背光面、相對安靜狀態</div></div>
+   </div>
+   <div class="callout"><strong>先記住一句話：</strong><br>陰陽是相對的，不是絕對的。要先知道比較的對象與條件，才能判斷哪一面偏陰、哪一面偏陽。</div>
+   <h2 style="font-size:1.45rem">陰陽的四個重要關係</h2>
+   <div class="principles">
+    <div class="principle"><b>01｜對立制約</b><p>兩方面性質不同，彼此牽制。像白天與夜晚呈現不同的活動節律。</p></div>
+    <div class="principle"><b>02｜互根互用</b><p>兩方面彼此依存。沒有「上」，就無從理解「下」；沒有比較的一方，也難以界定另一方。</p></div>
+    <div class="principle"><b>03｜消長平衡</b><p>兩方面會隨時間與條件而增減。白天逐漸轉向夜晚，就是常用的自然觀察例子。</p></div>
+    <div class="principle"><b>04｜相互轉化</b><p>在一定條件下，一方可能向相反方向轉變。傳統常用「物極必反」來說明這種觀點。</p></div>
+   </div>
+   <h2 style="font-size:1.45rem">陰陽如何用來理解人體？</h2>
+   <div class="two-col">
+    <div class="info"><h3>身體結構的分類</h3><p>傳統理論常以身體的內外、上下、背腹等相對位置，作為陰陽分類的參考。例如背部相對偏陽，腹部相對偏陰。</p></div>
+    <div class="info"><h3>身體功能的理解</h3><p>傳統理論常把較偏活動、溫煦的功能歸於陽，把較偏濡養、物質基礎的面向歸於陰。這是理論分類，不是把器官切成兩半。</p></div>
+   </div>
+   <div class="info"><h3>生活中的例子：白天與夜晚</h3><p>白天日照較多、活動通常較頻繁，傳統上常用「陽」來描述；夜晚較暗、活動減少，常用「陰」來描述。但這只是理解陰陽相對性的例子，不代表每個人的作息都必須完全相同。</p></div>
+   <div class="notice"><b>觀念提醒</b><br>陰陽是傳統中醫理論中的分類與解釋框架，不是現代解剖學中的兩種物質，也不能單靠陰陽分類診斷疾病或自行決定治療。陰陽的判斷具有相對性：同一件事，換了比較對象或觀察條件，分類可能不同。</div>
+  `,
+ CARD002:`
+   <div class="card-head"><span class="pill">圖解 002 / 100</span><span class="kicker">中醫基礎・五行學說</span></div>
+   <h2 class="card-title">五行：木、火、土、金、水的關係圖</h2>
+   <p class="subtitle">五行不是五種固定物質，而是用五種象徵特性，歸納事物的性質，並理解它們如何彼此促進、制約與維持協調。</p>
+   <div class="five-wheel">
+    <div class="phase wood"><span class="symbol">🌿</span><b>木</b><small>生發、舒展</small></div>
+    <div class="phase fire"><span class="symbol">🔥</span><b>火</b><small>溫熱、上炎</small></div>
+    <div class="phase earth"><span class="symbol">⛰</span><b>土</b><small>承載、生化</small></div>
+    <div class="phase metal"><span class="symbol">⚙</span><b>金</b><small>收斂、清肅</small></div>
+    <div class="phase water"><span class="symbol">💧</span><b>水</b><small>寒潤、下行</small></div>
+   </div>
+   <div class="callout"><strong>先記住一句話：</strong><br>五行是一套「分類＋關係」的思考模型。它不只把事物分成五類，更重視五類之間相生、相剋的動態關係。</div>
+   <h2 style="font-size:1.45rem">五行的兩種基本關係</h2>
+   <div class="relation">
+    <div><h3>① 相生：依序促進、資助</h3><p class="cycle">木 → 火 → 土 → 金 → 水 → 木</p><p>木可助火，火化為灰燼而歸土，土中可含礦物（金），金石凝露的傳統譬喻引出金生水，水又滋養草木。這些是古人取象比類的說明，不是現代化學因果定律。</p></div>
+    <div><h3>② 相剋：依序制約、限制</h3><p class="cycle">木 → 土 → 水 → 火 → 金 → 木</p><p>木制土、土制水、水制火、火制金、金制木。相剋在理論中不等於壞事；適度制約可避免某一方過度偏盛。</p></div>
+   </div>
+   <h2 style="font-size:1.45rem">相生與相剋要一起看</h2>
+   <div class="info"><h3>五行制化：有促進，也有制約</h3><p>五行理論不把「生」當成越多越好，也不把「剋」視為單純破壞。相生與相剋相互配合，形成傳統理論所說的協調狀態。只看相生，容易忽略制約；只看相剋，也會忽略資助與生長。</p></div>
+   <h2 style="font-size:1.45rem">五行如何用於中醫？</h2>
+   <div class="two-col">
+    <div class="info"><h3>五行配五臟</h3><p>傳統配屬為：木—肝、火—心、土—脾、金—肺、水—腎。這是中醫理論中的功能系統歸類，不是說肝臟由木構成、心臟就是火，也不等同現代解剖器官的分類。</p></div>
+    <div class="info"><h3>用來理解臟腑關係</h3><p>中醫以五行生剋關係，討論五臟功能系統之間的相互影響，並形成傳統的病機分析與辨證思路。臨床判斷仍須結合四診等資料，不能只憑五行配屬自行診斷。</p></div>
+   </div>
+   <div class="info"><h3>生活中的例子：園圃管理</h3><p>植物需要水分滋養，也需要適當修剪與空間限制。只增加灌溉不一定更好，完全不修整也可能失去平衡。這個比喻可幫助理解「生」與「剋」需要並存；它只是說明模型的生活譬喻，不是人體生理的直接證明。</p></div>
+   <div class="notice"><b>觀念提醒</b><br>五行的木、火、土、金、水，是傳統思想中的五類象徵特性及其關係，不應直接理解為五種化學元素。五行配臟腑、季節、情志等屬於傳統中醫理論架構；其理論用途與現代醫學的生理機制、實證證據應清楚區分。</div>
+   <div class="notice"><b>本張重點整理</b><br>五行特性：木生發、火溫熱、土承載、金收斂、水潤下。<br>相生順序：木火土金水。<br>相剋順序：木土水火金。<br>核心：生中有制、制中有生。</div>
+  `,
+ CARD003:`
+<div class="card-head"><span class="pill">圖解 003 / 100</span><span class="kicker">中醫基礎・五行與五臟</span></div>
+<h2 class="card-title">五行與五臟：木火土金水如何配屬人體？</h2>
+<p class="subtitle">中醫以五行的特性，理解五臟功能系統的分類與彼此關係；這不是把五臟當成五種物質，也不是現代解剖學的器官分類。</p>
+<div class="five-wheel">
+ <div class="phase wood"><span class="symbol">🌿</span><b>木・肝</b><small>疏泄、藏血</small></div>
+ <div class="phase fire"><span class="symbol">🔥</span><b>火・心</b><small>主血脈、藏神</small></div>
+ <div class="phase earth"><span class="symbol">⛰</span><b>土・脾</b><small>運化、統血</small></div>
+ <div class="phase metal"><span class="symbol">⚙</span><b>金・肺</b><small>主氣、司呼吸</small></div>
+ <div class="phase water"><span class="symbol">💧</span><b>水・腎</b><small>藏精、主水</small></div>
+</div>
+<div class="callout"><strong>先記住五組配屬：</strong><br>木—肝、火—心、土—脾、金—肺、水—腎。這是中醫臟象學說中的分類關係；「肝」「心」等名稱在此指傳統理論的功能系統，不完全等同現代醫學所指的單一解剖器官。</div>
+<h2 style="font-size:1.45rem">五臟為什麼這樣配五行？</h2>
+<div class="principles">
+ <div class="principle"><b>木・肝：生發、條達</b><p>木有生長、舒展的取象。中醫以此說明肝主疏泄等功能概念，常用來理解氣機的疏暢與調達。</p></div>
+ <div class="principle"><b>火・心：溫熱、向上</b><p>火有溫熱、明亮、上炎的特性。傳統理論以心主血脈、藏神等概念，說明心在整體功能系統中的地位。</p></div>
+ <div class="principle"><b>土・脾：承載、化生</b><p>土有承載與化生萬物的取象。中醫以脾主運化，說明飲食水穀的消化、吸收與精微輸布等功能概念。</p></div>
+ <div class="principle"><b>金・肺：清肅、收斂</b><p>金有清肅、收斂的取象。傳統理論以肺主氣、司呼吸及宣發肅降等概念，理解肺系功能。</p></div>
+ <div class="principle"><b>水・腎：寒潤、藏蓄</b><p>水有滋潤、下行、藏蓄的取象。中醫以腎藏精、主水等概念，說明腎在生長發育與水液代謝理論中的角色。</p></div>
+ <div class="principle"><b>提醒：五臟不是五個孤立單位</b><p>五臟在中醫理論中彼此關聯，五行配屬是理解其關係的一種架構，不代表每個臟只負責一項功能。</p></div>
+</div>
+<h2 style="font-size:1.45rem">把五行相生放進五臟關係</h2>
+<div class="relation">
+ <div><h3>相生的配屬順序</h3><p class="cycle">肝木 → 心火 → 脾土 → 肺金 → 腎水 → 肝木</p><p>依五行相生，木生火、火生土、土生金、金生水、水生木。中醫用這套關係討論五臟功能系統間的資助與影響，例如「腎水涵養肝木」是傳統理論中的關係表述。</p></div>
+ <div><h3>相剋的配屬順序</h3><p class="cycle">肝木 → 脾土 → 腎水 → 心火 → 肺金 → 肝木</p><p>依五行相剋，木剋土、土剋水、水剋火、火剋金、金剋木。這用來描述制約關係；不能直接解讀成某個解剖器官實際攻擊或破壞另一個器官。</p></div>
+</div>
+<div class="two-col">
+ <div class="info"><h3>生活中的理解：一張關係網</h3><p>可以把五臟想成一個彼此牽動的系統：某一環節的變化，依傳統理論可能影響其他環節。因此中醫辨證不只看單一症狀，也會綜合觀察整體表現。</p></div>
+ <div class="info"><h3>與現代醫學的界線</h3><p>現代醫學研究肝、心、脾、肺、腎等解剖器官及其生理功能；中醫五臟則是歷史形成的功能性理論系統。兩者名稱部分相同，但概念範圍與研究方法不同，不能直接畫上等號。</p></div>
+</div>
+<div class="notice"><b>觀念提醒</b><br>五行配五臟是傳統中醫理論，不代表五種元素構成人體，也不表示五臟之間存在已由現代醫學證實的「木生火」等物理因果鏈。五臟功能概念需放回中醫臟象、氣血津液及辨證理論中理解，不能只憑配屬自行診斷或治療。</div>
+<div class="notice"><b>本張重點整理</b><br>木—肝、火—心、土—脾、金—肺、水—腎。<br>相生：肝木→心火→脾土→肺金→腎水→肝木。<br>核心：五行提供理解五臟功能系統關係的傳統模型，不等同現代解剖學。</div>
+`
+,
+ CARD004:`
+<div class="card-head"><span class="pill">圖解 004 / 100</span><span class="kicker">中醫基礎・整體觀</span></div>
+<h2 class="card-title">中醫的整體觀：人體與自然如何相連？</h2>
+<p class="subtitle">中醫整體觀強調人體內部各部分彼此關聯，也重視人與自然環境、季節、氣候及生活條件的互動。</p>
+<div class="callout"><strong>先記住一句話：</strong><br>觀察身體時，不只看單一症狀，也要把它放回整個人的生活脈絡與身體表現中理解。</div>
+<h2 style="font-size:1.45rem">整體觀的兩個層次</h2>
+<div class="two-col">
+ <div class="info"><h3>① 人體內部的整體性</h3><p>臟腑、經絡、氣血津液在傳統理論中各有分工，也彼此聯繫。例如飲食攝取、消化吸收、氣血生成與身體活動，被放在相互關聯的系統中理解。</p></div>
+ <div class="info"><h3>② 人與自然環境的整體性</h3><p>季節、溫度、濕度、日照與生活作息，可能影響人的感受與生活安排。中醫以「天人相應」討論人體如何隨自然環境變化而調整。</p></div>
+</div>
+<h2 style="font-size:1.45rem">從單一症狀，擴大到整體觀察</h2>
+<div class="concept" style="grid-template-columns:1fr 190px 1fr">
+ <div class="pole"><h3>單一訊息</h3><p>例如：疲倦</p><p>只知道一項感受，資訊仍有限。</p></div>
+ <div class="mini-taiji"><i></i><b></b></div>
+ <div class="pole"><h3>整體脈絡</h3><p>睡眠、食慾、排便、寒熱感、活動量、發生時間</p><p>綜合訊息，才有助於辨析。</p></div>
+</div>
+<div class="info"><h3>生活中的例子：同樣疲倦，背景可能不同</h3><p>有人近期睡眠不足，有人活動量突然增加，也有人同時出現食慾改變或其他不適。整體觀提醒我們先了解背景，不要只憑「疲倦」一個詞就直接套用同一種解釋。</p></div>
+<div class="notice"><b>觀念提醒</b><br>整體觀不是「所有事情都互相影響」的空泛說法，而是提醒觀察時保留脈絡、關係與個體差異。中醫整體觀屬傳統理論架構，不能直接等同現代生理學的系統模型。</div>
+<div class="notice"><b>本張重點整理</b><br>人體內部：臟腑、經絡、氣血津液彼此關聯。<br>人與自然：環境、季節、氣候與生活條件納入觀察。<br>核心：由單一症狀擴大到整體脈絡。</div>
+`,
+ CARD005:`
+<div class="card-head"><span class="pill">圖解 005 / 100</span><span class="kicker">中醫基礎・診療原則</span></div>
+<h2 class="card-title">辨證論治：中醫如何整理身體訊息？</h2>
+<p class="subtitle">辨證論治是中醫診療的重要原則：先透過四診收集訊息，再綜合分析形成證候，最後依證候決定治療方向。</p>
+<div class="five-wheel">
+ <div class="phase wood"><span class="symbol">👁</span><b>望</b><small>觀察外在</small></div>
+ <div class="phase fire"><span class="symbol">👂</span><b>聞</b><small>聲音、氣味</small></div>
+ <div class="phase earth"><span class="symbol">💬</span><b>問</b><small>詢問情況</small></div>
+ <div class="phase metal"><span class="symbol">✋</span><b>切</b><small>脈診、按診</small></div>
+</div>
+<div class="callout"><strong>先記住一句話：</strong><br>四診是收集訊息，辨證是綜合分析，論治則是依辨出的證候決定治療方向。</div>
+<h2 style="font-size:1.45rem">從四診到論治的流程</h2>
+<div class="sequence"><span>四診收集</span><em>→</em><span>綜合分析</span><em>→</em><span>辨別證候</span><em>→</em><span>確立治法</span></div>
+<div class="two-col">
+ <div class="info"><h3>四診：收集不同面向</h3><p>望診觀察神色、形態、舌象等；聞診聽聲音、嗅氣味；問診了解症狀、病程、飲食與睡眠；切診包括脈診及按診等。</p></div>
+ <div class="info"><h3>辨證：整理訊息的關係</h3><p>會考慮症狀的性質、部位、時間、變化及彼此關係。相同症狀可能出現在不同證候；不同症狀也可能屬於相近證候。</p></div>
+</div>
+<h2 style="font-size:1.45rem">證候不等於疾病名稱</h2>
+<div class="relation">
+ <div><h3>疾病</h3><p>現代醫學疾病診斷，通常依據病因、病理、生理、檢查結果及臨床標準等判斷。</p></div>
+ <div><h3>證候</h3><p>中醫對某一階段身體反應與病理特點的概括，須由多項訊息綜合辨析。</p></div>
+</div>
+<div class="info"><h3>為什麼不能只靠症狀表自行套用？</h3><p>辨證需要整合四診資料、病程與個別情況。網路上的單一症狀對照表，不能取代合格醫療人員的診察。</p></div>
+<div class="notice"><b>觀念提醒</b><br>辨病與辨證回答問題的角度不同，臨床上可以各自提供資訊，但不能用辨證取代必要的檢查或急症處置。若有急性胸痛、呼吸困難、意識改變或大量出血等警訊，應優先尋求緊急醫療協助。</div>
+<div class="notice"><b>本張重點整理</b><br>四診：望、聞、問、切。<br>辨證：綜合訊息，辨別證候。<br>論治：依證候決定治療方向。</div>
+`,
+ CARD006:`
+<div class="card-head"><span class="pill">圖解 006 / 100</span><span class="kicker">五臟六腑・基本架構</span></div>
+<h2 class="card-title">五臟與六腑：名稱與基本分工</h2>
+<p class="subtitle">中醫以五臟、六腑概括人體內部重要功能系統。五臟偏重藏精氣，六腑偏重受納、傳化與排泄；這是臟象理論中的功能分類。</p>
+<div class="two-col">
+ <div class="info"><h3>五臟・藏精氣</h3><p>心、肝、脾、肺、腎。傳統理論稱五臟「藏精氣而不瀉」，重點在保存與調節精氣及相關功能。</p></div>
+ <div class="info"><h3>六腑・傳化物</h3><p>膽、胃、小腸、大腸、膀胱、三焦。傳統理論稱六腑「傳化物而不藏」，重點在受納、傳送、分清別濁與排泄。</p></div>
+</div>
+<h2 style="font-size:1.45rem">五臟與六腑的名稱</h2>
+<div class="five-wheel">
+ <div class="phase wood"><span class="symbol">肝</span><b>肝</b><small>木</small></div>
+ <div class="phase fire"><span class="symbol">心</span><b>心</b><small>火</small></div>
+ <div class="phase earth"><span class="symbol">脾</span><b>脾</b><small>土</small></div>
+ <div class="phase metal"><span class="symbol">肺</span><b>肺</b><small>金</small></div>
+ <div class="phase water"><span class="symbol">腎</span><b>腎</b><small>水</small></div>
+</div>
+<div class="info"><h3>六腑</h3><div class="sequence"><span>膽</span><span>胃</span><span>小腸</span><span>大腸</span><span>膀胱</span><span>三焦</span></div></div>
+<h2 style="font-size:1.45rem">臟與腑如何配合？</h2>
+<div class="relation">
+ <div><h3>傳統表裡配屬</h3><p class="cycle">心—小腸<br>肺—大腸<br>脾—胃<br>肝—膽<br>腎—膀胱<br>心包—三焦</p></div>
+ <div><h3>三焦為什麼特別？</h3><p>三焦是六腑之一，但沒有完全對應的單一現代解剖器官。傳統理論常以上焦、中焦、下焦描述氣化及水液運行等功能區域。</p></div>
+</div>
+<div class="notice"><b>觀念提醒</b><br>中醫臟腑名稱與現代解剖器官名稱有重疊，但概念範圍不同。例如中醫「脾」的運化功能，不能直接等同解剖學脾臟。理解時先掌握傳統功能，再與現代解剖生理概念清楚區分。</div>
+<div class="notice"><b>本張重點整理</b><br>五臟：心、肝、脾、肺、腎。<br>六腑：膽、胃、小腸、大腸、膀胱、三焦。<br>核心：五臟偏重藏精氣，六腑偏重傳化物。</div>
+`,
+ CARD007:`
+<div class="card-head"><span class="pill">圖解 007 / 100</span><span class="kicker">五臟六腑・心</span></div>
+<h2 class="card-title">心：主血脈與藏神</h2>
+<p class="subtitle">中醫所說的「心」，除了與血脈運行相關，也包含精神、意識與思維活動的傳統功能概念；不等同於單純的解剖學心臟。</p>
+<div class="two-col">
+ <div class="info"><h3>主血脈</h3><p>傳統理論認為心氣推動血液在脈中運行，心、血、脈彼此相關。面色、脈象等在中醫診察中可作為觀察線索。</p></div>
+ <div class="info"><h3>藏神</h3><p>「神」在中醫語境中涉及精神活動、意識、思維與情志表現。心藏神是臟象理論對這些活動所作的功能歸納。</p></div>
+</div>
+<h2 style="font-size:1.45rem">心在傳統臟象理論中的位置</h2>
+<div class="concept">
+ <div class="pole"><h3>血脈</h3><p>心氣推動血行</p><p>心、血、脈相互關聯</p></div>
+ <div class="mini-taiji"><i></i><b></b></div>
+ <div class="pole"><h3>神志</h3><p>精神活動</p><p>意識、思維與情志</p></div>
+</div>
+<div class="info"><h3>與其他臟腑的關係</h3><p>心與脾、肝、腎等在氣血生成、血液貯藏調節及精神活動等理論上互有關聯；辨析時通常不孤立看待心。</p></div>
+<div class="info"><h3>常見觀察線索</h3><p>中醫可能結合心悸、睡眠、精神狀態、舌象及脈象等資訊辨析。這些線索並非某一證候或心臟疾病的專屬指標。</p></div>
+<div class="notice"><b>與現代醫學的界線</b><br>現代醫學的心臟主要是循環系統的泵血器官；中醫「心藏神」則屬傳統功能概念，不能直接說成心臟解剖結構負責全部精神活動。</div>
+<div class="notice"><b>觀念提醒</b><br>若出現胸痛、胸悶伴呼吸困難、暈厥或持續心悸等情況，應及時接受醫療評估。</div>
+`,
+ CARD008:`
+<div class="card-head"><span class="pill">圖解 008 / 100</span><span class="kicker">五臟六腑・肺</span></div>
+<h2 class="card-title">肺：主氣、司呼吸</h2>
+<p class="subtitle">中醫認為肺與呼吸、氣的宣發肅降及水液運行等功能有關，也將肺與皮毛、鼻竅等建立傳統聯繫。</p>
+<div class="two-col">
+ <div class="info"><h3>主氣、司呼吸</h3><p>肺透過呼吸與外界交換清氣，是中醫對呼吸功能的概括；傳統理論也認為肺參與全身之氣的生成與調節。</p></div>
+ <div class="info"><h3>主宣發與肅降</h3><p>宣發指向上、向外布散的功能；肅降指向下、向內清肅下降的功能。兩者共同描述肺氣運行的方向與作用。</p></div>
+</div>
+<h2 style="font-size:1.45rem">肺的傳統功能關係圖</h2>
+<div class="five-wheel">
+ <div class="phase metal"><span class="symbol">↗</span><b>宣發</b><small>向上、向外</small></div>
+ <div class="phase water"><span class="symbol">↘</span><b>肅降</b><small>向下、向內</small></div>
+ <div class="phase wood"><span class="symbol">呼</span><b>呼吸</b><small>吐故</small></div>
+ <div class="phase fire"><span class="symbol">吸</span><b>吸入</b><small>納新</small></div>
+ <div class="phase earth"><span class="symbol">水</span><b>通調水道</b><small>傳統水液概念</small></div>
+</div>
+<div class="info"><h3>肺通調水道</h3><p>中醫認為肺參與水液輸布與下行，並與脾、腎、膀胱等功能系統相互配合。這是傳統水液代謝理論，不是肺臟直接過濾尿液。</p></div>
+<div class="info"><h3>肺與皮毛、鼻</h3><p>傳統理論稱肺合皮毛、開竅於鼻，因而會把呼吸、鼻部、皮膚及衛外功能放在相關脈絡中觀察。</p></div>
+<div class="notice"><b>與現代醫學的界線</b><br>現代肺臟負責氣體交換等生理功能；中醫肺的概念涵蓋較廣的功能聯繫，不能將宣發、肅降等直接視為已確認的解剖機制。</div>
+<div class="notice"><b>觀念提醒</b><br>呼吸困難、嘴唇發紫、咳血或高燒合併明顯喘促等情況，應儘速就醫。</div>
+`
+
+};
+let activeTopic=0,activeLesson=0;
+const themes=document.getElementById('themes'),list=document.getElementById('lessonList');
+themes.innerHTML=topics.map((t,i)=>`<button class="theme ${i===0?'active':''}" data-topic="${i}" aria-pressed="${i===0}"><span class="num">主題 ${t.no}</span><strong>${t.name}</strong><small>${t.titles.length} 張圖解</small></button>`).join('');
+function render(){
+ const t=topics[activeTopic];
+ document.getElementById('selectedTopicName').textContent=`${t.no}｜${t.name}`;
+ document.getElementById('selectedTopicCount').textContent=`共 ${t.titles.length} 張圖解`;
+ list.innerHTML=t.titles.map((title,i)=>{const key=`${activeTopic+1}-${i}`,available=!!cards[key];return `<button class="lesson-option ${i===activeLesson?'active':''}" data-lesson="${i}" ${i===activeLesson?'aria-current="true"':''}><span class="lesson-no">${String((topics.slice(0,activeTopic).reduce((n,x)=>n+x.titles.length,0)+i+1)).padStart(3,'0')}</span><span>${title}</span><span class="status">${available?'已開放':'編輯中'}</span></button>`}).join('');
+ document.querySelectorAll('.theme').forEach((b,i)=>{b.classList.toggle('active',i===activeTopic);b.setAttribute('aria-pressed',String(i===activeTopic));});
+ const key=`${activeTopic+1}-${activeLesson}`,which=cards[key],stage=document.getElementById('cardStage');
+ if(which){stage.innerHTML=`<div class="card-view">${cardHTML[which]}<div class="navrow"><button class="nav" id="prev" ${activeLesson===0?'disabled':''}>← 上一張</button><button class="nav" id="next" ${activeLesson===t.titles.length-1?'disabled':''}>下一張 →</button></div></div>`;}
+ else{const n=topics.slice(0,activeTopic).reduce((v,x)=>v+x.titles.length,0)+activeLesson+1;stage.innerHTML=`<div class="empty-card"><div class="eyebrow">圖解 ${String(n).padStart(3,'0')} / 100</div><h2 style="font-family:'Noto Serif TC','Songti TC',serif;color:var(--ink)">${t.titles[activeLesson]}</h2><p>這張圖解正在編輯中，完成後即可在這裡閱讀。你可以直接從上方目錄切換其他圖解。</p></div><div class="navrow"><button class="nav" id="prev" ${activeLesson===0?'disabled':''}>← 上一張</button><button class="nav" id="next" ${activeLesson===t.titles.length-1?'disabled':''}>下一張 →</button></div>`;}
+ list.querySelectorAll('.lesson-option').forEach(b=>b.addEventListener('click',()=>{activeLesson=Number(b.dataset.lesson);render();}));
+ document.getElementById('prev')?.addEventListener('click',()=>{if(activeLesson>0){activeLesson--;render();list.querySelector('.active')?.scrollIntoView({block:'nearest'});}});
+ document.getElementById('next')?.addEventListener('click',()=>{if(activeLesson<t.titles.length-1){activeLesson++;render();list.querySelector('.active')?.scrollIntoView({block:'nearest'});}});
+}
+themes.querySelectorAll('.theme').forEach(b=>b.addEventListener('click',()=>{activeTopic=Number(b.dataset.topic);activeLesson=0;render();}));
+render();
+</script>
+</body>
+</html>
